@@ -67,7 +67,7 @@
   };
 
   /* ---- Truck specifications (spec table overrides) ----
-     The markup ships with typical/published specs for this 22-ft box truck class (sourced from
+     The markup ships with typical/published specs for this 24-ft box truck class (sourced from
      commercial box-truck rental spec sheets), never Heavy Hitter's own certified measurements.
      Fill a field here with the owner's confirmed exact measurement for this unit to override that
      typical value and switch the row's styling to "confirmed" — leave "" to keep showing the
