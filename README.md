@@ -129,7 +129,7 @@ reaches wherever you expect it before relying on it for real leads.
 ## 6b. Subcontractor / owner-operator partner program (`#partner`)
 
 A separate section/application from the customer quote flow, for tractor-trailer
-and box truck (22'-35') operators who want assigned work under Heavy Hitter.
+and box truck (24'-35') operators who want assigned work under Heavy Hitter.
 Deliberately has **no public rate table** — pay is confirmed privately per
 assignment because it varies by lane, distance, demand, and day-of conditions.
 If that changes, don't add fixed public numbers back without re-checking they
